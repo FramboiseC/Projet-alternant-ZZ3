@@ -28,8 +28,13 @@ Nous suiverons :
 
 ### Organisation des pages
 
-- page d’accueil (profil : profs, élèves, tuteurs)
+- page d’accueil (profils : profs, élèves, tuteurs)
 - page Admin avec affectation tuteurs
 - module pour l'affichage des documents pdf et la signature de documents 
 - page élèves : voir les documents de leur année en cours
 - page profils : voir les documents de chaque élève
+
+## Commandes
+
+Pour lancer le site :
+`npm run start:dev` dans le terminal associé au backend.
