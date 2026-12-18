@@ -28,7 +28,7 @@ Nous suiverons :
 
 ### Organisation des pages
 
-- page d’accueil (profils : profs, élèves, tuteurs)
+- page d'accueil (profils : profs, élèves, tuteurs)
 - page Admin avec affectation tuteurs
 - module pour l'affichage des documents pdf et la signature de documents 
 - page élèves : voir les documents de leur année en cours
